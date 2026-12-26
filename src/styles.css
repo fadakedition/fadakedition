@@ -86,3 +86,340 @@ dialog .art{border-radius:0}
 @media(max-width:650px){.wrap{width:calc(100% - 32px)}.header{min-height:69px}.header nav{display:none}.wordmark{font-size:20px}.header-action{padding:8px;font-size:12px}.hero,.admin-grid{grid-template-columns:1fr}.hero{padding:28px 0 32px}.hero-visual{min-height:0;aspect-ratio:1.35}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.filters{align-items:flex-start;flex-direction:column}.section-head{align-items:baseline}.count{text-align:right}.card-title h3{font-size:17px}.card-meta{font-size:11px}}
 @media(max-width:370px){.grid{grid-template-columns:1fr}.admin-panel{padding:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.art img{transition:none}}
+
+/* ===== NOUVELLE IDENTITÉ FADAK ÉDITION ===== */
+
+:root {
+  --lime: #315b49;
+  --muted: #59665d;
+  --line: #dedfd5;
+  --cream: #faf7ef;
+  --sage: #e4ebdd;
+  --gold: #bd8a42;
+  --paper: #ffffff;
+  color: #293b31;
+  background: var(--cream);
+  color-scheme: light;
+}
+
+body {
+  background: var(--cream);
+  font-family: "DM Sans", sans-serif;
+}
+
+/* En-tête et navigation */
+
+.header {
+  min-height: 90px;
+  border-bottom: 1px solid var(--line);
+}
+
+.wordmark {
+  font-size: 27px;
+  color: #315b49;
+}
+
+.wordmark span {
+  color: var(--gold);
+}
+
+nav {
+  font-weight: 600;
+  color: #59665d;
+}
+
+nav a:hover {
+  color: #315b49;
+}
+
+.header-action {
+  background: var(--paper);
+  border-radius: 30px;
+  padding: 12px 18px;
+}
+
+/* Page d'accueil */
+
+.hero {
+  gap: 40px;
+  padding: 50px 0 55px;
+}
+
+.hero-copy {
+  padding: 25px 0;
+}
+
+.kicker {
+  color: #315b49;
+  letter-spacing: .12em;
+}
+
+h1, h2 {
+  font-family: "Instrument Serif", Georgia, serif;
+  color: #315b49;
+}
+
+h1 {
+  font-size: clamp(52px, 6.5vw, 100px);
+  line-height: 1;
+  letter-spacing: -.025em;
+}
+
+h1 em, h1 span, .section-head h2 span {
+  color: #315b49;
+}
+
+.hero p, .about p, .detail-copy p {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 550px;
+  font-size: 16px;
+}
+
+.hero-visual {
+  background: var(--sage);
+  border-radius: 22px;
+}
+
+.visual-note {
+  background: var(--cream);
+  color: #315b49;
+  border-radius: 8px;
+}
+
+/* Boutons */
+
+.button {
+  padding: 14px 23px;
+  border-radius: 30px;
+  transition: background .2s, border-color .2s;
+}
+
+.primary {
+  background: #315b49;
+  color: #ffffff;
+  border-color: #315b49;
+}
+
+.primary:hover {
+  background: #244536;
+  border-color: #244536;
+}
+
+/* Collections */
+
+.collection {
+  padding: 55px 0 65px;
+}
+
+h2 {
+  font-size: clamp(42px, 5vw, 68px);
+}
+
+.tabs button {
+  background: #ffffff;
+  color: #315b49;
+  padding: 10px 18px;
+  font-weight: 600;
+}
+
+.tabs button[aria-pressed=true] {
+  background: #315b49;
+  color: #ffffff;
+  border-color: #315b49;
+}
+
+.search {
+  background: #ffffff;
+  border-radius: 25px;
+  padding: 11px 15px;
+}
+
+/* Cartes des livres et magazines */
+
+.grid {
+  gap: 24px;
+}
+
+.card-button {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: 0 4px 15px rgba(49,91,73,.05);
+  transition: box-shadow .25s, border-color .25s;
+}
+
+.card-button:hover {
+  border-color: #9aaf9e;
+  box-shadow: 0 8px 24px rgba(49,91,73,.12);
+}
+
+.art, .skeleton {
+  aspect-ratio: 1;
+  background: #eceee5;
+  border-radius: 12px;
+}
+
+.art img {
+  object-fit: contain;
+  padding: 12px;
+}
+
+.art-Modèles {
+  background: #e7c7b5;
+  color: #513b2c;
+}
+
+.art-Ressources {
+  background: #e4ebdd;
+  color: #315b49;
+}
+
+.skeleton {
+  background: #e8e8df;
+}
+
+.card-meta {
+  color: #59665d;
+  font-size: 12px;
+}
+
+.card-title {
+  padding-top: 10px;
+}
+
+.card-title h3 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #315b49;
+}
+
+/* Présentation de Fadak Édition */
+
+.about {
+  background: var(--sage);
+  border: 0;
+  border-radius: 20px;
+  padding: 32px;
+  margin-bottom: 30px;
+}
+
+.about h2 {
+  color: #315b49;
+}
+
+/* Fiches produits */
+
+dialog {
+  background: #ffffff;
+  color: #293b31;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+}
+
+dialog::backdrop {
+  background: rgba(30,47,38,.65);
+}
+
+dialog .art {
+  aspect-ratio: 4/3;
+  max-height: 48vh;
+  background: var(--cream);
+}
+
+.close {
+  background: #ffffff;
+  color: #315b49;
+  box-shadow: 0 2px 10px rgba(0,0,0,.12);
+}
+
+.detail-copy {
+  padding: 28px;
+}
+
+.detail-copy h2 {
+  color: #315b49;
+}
+
+/* Espace administrateur */
+
+.admin-panel {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(49,91,73,.05);
+}
+
+.admin-panel h2 {
+  color: #315b49;
+}
+
+.admin-panel input,
+.admin-panel textarea,
+.admin-panel select {
+  background: #faf7ef;
+  color: #293b31;
+  border: 1px solid #d4dbd0;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+/* Pied de page */
+
+.footer {
+  color: #59665d;
+  padding: 20px 0;
+}
+
+/* Version mobile */
+
+@media (max-width: 650px) {
+  .header {
+    min-height: 72px;
+  }
+
+  .wordmark {
+    font-size: 21px;
+  }
+
+  .header-action {
+    padding: 8px 11px;
+  }
+
+  .hero {
+    gap: 20px;
+    padding: 25px 0 35px;
+  }
+
+  h1 {
+    font-size: 54px;
+  }
+
+  .grid {
+    gap: 12px;
+  }
+
+  .card-button {
+    padding: 9px;
+    border-radius: 12px;
+  }
+
+  .card-title h3 {
+    font-size: 15px;
+  }
+
+  .art img {
+    padding: 6px;
+  }
+
+  .about {
+    padding: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button, .card-button, .art img {
+    transition: none;
+  }
+}
